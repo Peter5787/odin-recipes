@@ -2,3 +2,6 @@
 simple recipes website
 
 The goal of this project to incorporate html knowledge that I've got on The Odin Project into practice. Also I will practice using CLI, git and organize file system.
+
+## images
+Photo by [GKVP](https://unsplash.com/@gkvp?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/a-loaf-of-bread-sitting-on-top-of-a-wooden-cutting-board-rshOdU8wuX8?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
